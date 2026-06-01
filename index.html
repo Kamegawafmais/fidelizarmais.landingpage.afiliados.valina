@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Clube de Afiliados — Programa de Benefícios da Loja</title>
+  <meta name="description" content="Participe do Clube de Afiliados: acumule pontos, resgate cupons, divulgue produtos e receba comissionamento pelas vendas realizadas." />
+  <meta name="theme-color" content="#0f172a" />
+  <meta property="og:title" content="Clube de Afiliados — Programa de Benefícios" />
+  <meta property="og:description" content="Acumule pontos, resgate vantagens e ganhe comissões indicando produtos." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="Página inicial do Clube de Afiliados">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Clube<strong>Afiliados</strong></span>
+      </a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#comissionamento">Comissionamento</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#cadastro">Entrar no clube</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-ghost" data-action="login" href="#">Já faço parte</a>
+        <a class="btn btn-primary" data-action="register" href="#cadastro">Quero fazer parte</a>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div id="mobile-nav" class="mobile-nav" hidden>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#comissionamento">Comissionamento</a>
+      <a href="#beneficios">Benefícios</a>
+      <a href="#cadastro">Entrar no clube</a>
+      <div class="mobile-actions">
+        <a class="btn btn-ghost" data-action="login" href="#">Já faço parte</a>
+        <a class="btn btn-primary" data-action="register" href="#cadastro">Quero fazer parte</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO / Consulta de saldo -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Clube de Afiliados</span>
+          <h1 id="hero-title">Transforme cada indicação em <span class="grad">recompensa</span>.</h1>
+          <p class="lead">
+            Acumule pontos com compras, avaliações e indicações. Resgate cupons,
+            cashback e comissionamento direto pelo CPF ou CNPJ cadastrado na loja.
+          </p>
+
+          <form class="balance-card" id="balance-form" novalidate aria-labelledby="balance-title">
+            <h2 id="balance-title" class="balance-title">Consulte seu saldo</h2>
+            <p class="balance-sub">Informe seu CPF ou CNPJ para visualizar pontos, créditos e cupons disponíveis.</p>
+            <div class="field">
+              <label for="document" class="sr-only">CPF ou CNPJ</label>
+              <input
+                id="document"
+                name="document"
+                type="text"
+                inputmode="numeric"
+                autocomplete="off"
+                placeholder="000.000.000-00"
+                aria-describedby="document-help document-error"
+                required
+              />
+              <button type="submit" class="btn btn-primary">Consultar</button>
+            </div>
+            <p id="document-help" class="field-help">Use o mesmo documento utilizado em suas compras.</p>
+            <p id="document-error" class="field-error" role="alert" hidden></p>
+            <div class="hero-cta-row">
+              <a class="btn btn-secondary" data-action="login" href="#">Já faço parte</a>
+              <a class="btn btn-link" data-action="register" href="#cadastro">Quero fazer parte →</a>
+            </div>
+          </form>
+        </div>
+
+        <aside class="hero-visual" aria-hidden="true">
+          <div class="orb orb-a"></div>
+          <div class="orb orb-b"></div>
+          <div class="floating-card card-1">
+            <div class="fc-row"><span class="dot"></span><strong>URL curta e amigável</strong></div>
+            <p>Faça seus envios</p>
+          </div>
+          <div class="floating-card card-2">
+            <div class="fc-row"><span class="dot warm"></span><strong>Comissões personalizadas</strong></div>
+            <p>Receba comissionamento conforme suas vendas</p>
+          </div>
+          <div class="floating-card card-3">
+            <div class="fc-row"><span class="dot cool"></span><strong>Upload de materiais</strong></div>
+            <p>Estará sempre ativo para sua divulgação</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Como funciona -->
+    <section id="como-funciona" class="section" aria-labelledby="how-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Como funciona</span>
+          <h2 id="how-title">Sua rotina no clube em poucos passos</h2>
+          <p>Tudo foi pensado para ser direto e simples.</p>
+        </header>
+
+        <ol class="steps" role="list">
+          <li class="step">
+            <span class="step-num" aria-hidden="true">01</span>
+            <h3>Utilize os materiais da loja</h3>
+            <p>Disponibilize conteúdos criativos para promover os produtos e serviços da loja.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">02</span>
+            <h3>Faça vídeos e indique os produtos</h3>
+            <p>Crie conteúdo envolvente e compartilhe os links únicos para promover os produtos.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">03</span>
+            <h3>Realize vendas pelo link ou código</h3>
+            <p>Vendas realizadas através dos seus links ou cupons geram comissionamento.</p>
+          </li>
+          <li class="step">
+            <span class="step-num" aria-hidden="true">04</span>
+            <h3>Receba comissionamento pela venda realizada</h3>
+            <p>Receba o valor correspondente ao comissionamento pelas vendas concluídas através dos seus links ou cupons.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 3. Como funciona o comissionamento -->
+    <section id="comissionamento" class="section section-alt" aria-labelledby="comm-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Comissionamento</span>
+          <h2 id="comm-title">Como funciona o comissionamento</h2>
+          <p>Cada loja define seu próprio percentual de comissionamento.</p>
+        </header>
+
+        <div class="comm-grid">
+          <article class="comm-card">
+            <span class="comm-step">1</span>
+            <h3>Cálculo de comissionamento</h3>
+            <p>Cálculo de comissionamento pela venda realizada (verifique em seu painel o percentual de comissionamento atributo no seu perfil - taxas a partir de X%).</p>
+          </article>
+          <article class="comm-card">
+            <span class="comm-step">2</span>
+            <h3>Formas de Repasse</h3>
+            <p>Formas de Repasse (pix, transferências, cashback na loja, produtos etc).</p>
+          </article>
+          <article class="comm-card">
+            <span class="comm-step">3</span>
+            <h3>Emita nota fiscal</h3>
+            <p>Emita nota fiscal (envie para os dados registrados no regulamento do seu painel administrativo) OU Aguarde contato da marca para receber informações de comissionamento.</p>
+          </article>
+          <article class="comm-card comm-card-wide">
+            <span class="comm-step">★</span>
+            <h3>Fluxo completo</h3>
+            <p class="flow">
+              <span>Use os materiais</span><span aria-hidden="true">→</span>
+              <span>Grave vídeos e indique</span><span aria-hidden="true">→</span>
+              <span>Venda pelo link/cupom</span><span aria-hidden="true">=</span>
+              <span class="flow-end">Receba comissão</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Benefícios -->
+    <section id="beneficios" class="section" aria-labelledby="ben-title">
+      <div class="container">
+        <header class="section-head">
+          <span class="eyebrow">Benefícios</span>
+          <h2 id="ben-title">Mais rotina no clube, mais vantagens para você</h2>
+          <p>Acumule, evolua de nível e desbloqueie experiências exclusivas dos afiliados.</p>
+        </header>
+
+        <div class="benefits-grid">
+          <article class="benefit">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.39 4.84L19.8 7.6l-3.9 3.8.92 5.36L12 14.9l-4.82 1.86.92-5.36-3.9-3.8 5.41-.76L12 2z"/></svg>
+            </div>
+            <h3>Visualização de Comissões</h3>
+            <p>Veja em tempo real o valor das suas comissões e o desempenho dos seus links  e cupons.</p>
+          </article>
+          <article class="benefit">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/></svg>
+            </div>
+            <h3>Conexão com a marca</h3>
+            <p>Conteúdos exclusivos e oportunidades de colaboração com a marca.</p>
+          </article>
+          <article class="benefit">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>
+            </div>
+            <h3>Suporte técnico</h3>
+            <p>Assistência especializada para resolver dúvidas e problemas relacionados ao seu cadastro e ao uso do painel de afiliados.</p>
+          </article>
+          <article class="benefit">
+            <div class="benefit-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12l4-8 5 6 4-4 5 14H3z"/></svg>
+            </div>
+            <h3>Níveis de afiliado</h3>
+            <p>Evolua de perfil e desbloqueie maiores percentuais de comissão.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CTA final / Cadastro -->
+    <section id="cadastro" class="cta-final" aria-labelledby="cta-title">
+      <div class="container cta-grid">
+        <div class="cta-visual" aria-hidden="true">
+          <span class="visual-glow"></span>
+
+          <span class="orbit orbit-one"></span>
+          <span class="orbit orbit-two"></span>
+          <span class="orbit orbit-three"></span>
+
+          <span class="node node-one"></span>
+          <span class="node node-two"></span>
+          <span class="node node-three"></span>
+          <span class="node node-four"></span>
+
+          <span class="beam beam-one"></span>
+          <span class="beam beam-two"></span>
+          <span class="beam beam-three"></span>
+
+          <span class="spark spark-one"></span>
+          <span class="spark spark-two"></span>
+          <span class="spark spark-three"></span>
+        </div>
+        <div class="cta-copy">
+          <span class="eyebrow eyebrow-light">Venha fazer parte</span>
+          <h2 id="cta-title">Pronto para começar a ganhar com cada indicação?</h2>
+          <p>Cadastre-se em minutos e acesse o painel completo de afiliado: link próprio, materiais oficiais e relatórios em tempo real.</p>
+          <ul class="cta-list" role="list">
+            <li>Acesso imediato ao painel administrativo</li>
+            <li>Materiais de divulgação prontos para uso</li>
+            <li>Comissionamento transparente por venda</li>
+          </ul>
+          <div class="cta-actions">
+            <a class="btn btn-primary btn-lg" data-action="register" href="#">Quero fazer parte</a>
+            <a class="btn btn-ghost btn-lg" data-action="login" href="#">Já faço parte</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div>
+        <a href="#" class="brand">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">Clube<strong>Afiliados</strong></span>
+        </a>
+        <p class="muted">Template base de landing page para clubes de afiliados.</p>
+      </div>
+      <nav aria-label="Rodapé">
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#comissionamento">Comissionamento</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#cadastro">Cadastro</a>
+      </nav>
+      <p class="muted small">© <span id="year"></span> Sua loja. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="./script.js" defer></script>
+</body>
+</html>
